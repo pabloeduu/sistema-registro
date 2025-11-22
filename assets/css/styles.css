@@ -1,0 +1,13 @@
+body{font-family:Arial;background:lch(100% 0.01 296.81);margin:0}
+.login-page{display:flex;justify-content:center;align-items:center;height:100vh}
+.login-card{background:#e4c3c3;padding:30px;border-radius:14px;box-shadow:0 6px 20px rgba(0, 0, 0, 0.411);width:320px}
+.input{width:100%;padding:12px;margin:6px 0;border-radius:14px;border:1px solid #000000}
+.btn{padding:12px 14px;border:none;border-radius:10px;cursor:pointer}
+.btn-primary{background:#9e4c7c;color:#4b0b0b;width:100%}
+.app-container{padding:30px}
+.main-card{background:#dbbebe;border-radius:18px;padding:25px;box-shadow:0 4px 18px rgba(0,0,0,.1)}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.table-wrap{margin-top:20px;overflow-x:auto}
+table.styled{width:100%;border-collapse:collapse}
+table.styled th,table.styled td{padding:10px;border-bottom:1px solid #2b0404}
+.btn-logout{color:#ca44ff;text-decoration:none}
